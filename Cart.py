@@ -1,8 +1,8 @@
 products = {
-    'milk': 30,
-    'bread': 50,
-    'butter': 40,
-    'cheese': 50,
+    'Milk': 30,
+    'Bread': 50,
+    'Butter': 40,
+    'Cheese': 50,
 }
 
 
