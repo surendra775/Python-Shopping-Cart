@@ -28,7 +28,7 @@ A command-line shopping cart application built using Python. This project allows
 
 
 
-\## 🛠️ Technologies Used
+\## 🛠️ Technologies Used For The Project
 
 
 
